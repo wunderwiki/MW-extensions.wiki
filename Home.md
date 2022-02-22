@@ -1,4 +1,4 @@
-# WonderWiki
+# WunderWiki
 WonderWiki helps to turn traditional book publishing into a digital-first experience. The focus is on maximizing book content visibility, creating a vibrant and engaging community, and supporting continuous content improvement. Traditional book authoring often relies on using word or LaTex to create the content first. Creating a digital presence and community for the book often comes as an afterthought. This is what WonderWiki helps to change.
 
 Authoring:
