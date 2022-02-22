@@ -1,5 +1,5 @@
 # WunderWiki
-WonderWiki helps to turn traditional book publishing into a digital-first experience. The focus is on maximizing book content visibility, creating a vibrant and engaging community, and supporting continuous content improvement. Traditional book authoring often relies on using word or LaTex to create the content first. Creating a digital presence and community for the book often comes as an afterthought. This is what WonderWiki helps to change.
+WunderWiki helps to turn traditional book publishing into a digital-first experience. The focus is on maximizing book content visibility, creating a vibrant and engaging community, and supporting continuous content improvement. Traditional book authoring often relies on using word or LaTex to create the content first. Creating a digital presence and community for the book often comes as an afterthought. This is what WunderWiki helps to change.
 
 Authoring:
 * Book content is authored online first, in a classical wikipedia format
@@ -15,10 +15,10 @@ Publishing:
 
 Book promotion and community building:
 * The wiki format of the book content is ideally suited for creating a high level of "stickiness" with search engines, which will direct traffic to the wiki
-* With the WonderWiki extensions, the author can then engage with his audience directly, e.g. via the LinkedIn integration
-* Instead of a "closed" internal discussion forum, WonderWiki integrates with LinkedIn to allow commenting and discussion of book pages on LI
+* With the WunderWiki extensions, the author can then engage with his audience directly, e.g. via the LinkedIn integration
+* Instead of a "closed" internal discussion forum, WunderWiki integrates with LinkedIn to allow commenting and discussion of book pages on LI
 * This way, the visibility of the book content can be increased by harnessing the social networks of the book authors and contributors
 
 Content navigation:
-* The WonderWiki supports a highly visible way of navigating book content online, creating a great online experience even for complex content
+* The WunderWiki supports a highly visible way of navigating book content online, creating a great online experience even for complex content
 * Automatic conversion of book visuals into an online training flow is ideal for books which are intended to be used in combination with trainings or academic classes
