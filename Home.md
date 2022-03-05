@@ -25,7 +25,7 @@ Content navigation:
 
 # HowTo
 The following features are currently available. Click on the links to get more details on how to use/configure them:
-* Installation
+* [Installation](Installation)
 * Slide tours
 * Newsletter
 * LinkedIn Integration
