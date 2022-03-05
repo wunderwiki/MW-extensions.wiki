@@ -25,9 +25,9 @@ Content navigation:
 
 # HowTo
 The following features are currently available. Click on the links to get more details on how to use/configure them:
-* [Installation](Installation)
-* [Slide Tours](Slide-Tours)
-* [Newsletter](Newsletter)
-* [LinkedIn Integration](LinkedIn-Integration)
-* [Word Export](Word-Export)
-* [Custom Sidebar](Custom-Sidebar)
+* [Installation](1.1-Installation)
+* [Slide Tours](2.1-Slide-Tours)
+* [Newsletter](3.1-Newsletter)
+* [LinkedIn Integration](4.1-LinkedIn-Integration)
+* [Word Export](5.1-Word-Export)
+* [Custom Sidebar](6.1-Custom-Sidebar)
