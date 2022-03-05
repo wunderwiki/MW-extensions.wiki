@@ -8,7 +8,7 @@ To set up your LinkedIn integration:
 4. Go to the Auth menu, and add a redirect url with the complete link to your `Special:LinkedinDiscussions` page.
 Example: `https://example.com/index.php/Special:LinkedinDiscussions`.
 5. Copy the client ID, and client secret, and add it to your `LocalSettings.php` file.
-** a. Client ID as the `LinkedIn_CLIENT_ID` setting
-** b. Client Secret as the `LinkedIn_CLIENT_SECRET` setting
+* a. Client ID as the `LinkedIn_CLIENT_ID` setting
+* b. Client Secret as the `LinkedIn_CLIENT_SECRET` setting
 6. Go to the `Special:LinkedInDiscussion` page, and click on Authenticate LinkedIn . You should be logged in succesfully after that. The page will now
 list all of your site's pages, with a new option, to Create Discussion for them.
