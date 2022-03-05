@@ -30,4 +30,4 @@ The following features are currently available. Click on the links to get more d
 * [Newsletter](Newsletter)
 * [LinkedIn Integration](LinkedIn-Integration)
 * [Word Export](Word-Export)
-* [Custom Sidebar](Custom Sidebar)
+* [Custom Sidebar](Custom-Sidebar)
