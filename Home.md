@@ -22,3 +22,12 @@ Book promotion and community building:
 Content navigation:
 * The WunderWiki supports a highly visible way of navigating book content online, creating a great online experience even for complex content
 * Automatic conversion of book visuals into an online training flow is ideal for books which are intended to be used in combination with trainings or academic classes
+
+# HowTo
+The following features are currently available. Click on the links to get more details on how to use/configure them:
+* Installation
+* Slide tours
+* Newsletter
+* LinkedIn Integration
+* Word export
+* Custom sidebar
