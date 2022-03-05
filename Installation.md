@@ -3,8 +3,11 @@
 2. Add the snippet below at the end of your localSettings.php file, located in your site's root. Replace the Site Address and Site Name values with your own.
 
 `$wgWikiPublisherConfig = [`
+
 `"Site Address" => "https://yoursiteaddress.com/",`
+
 `"Site Name" => "Your Site's Name",`
+
 `];`
 
 3. Add the line wfLoadExtension( 'WikiPublisher' ); after the above snippet.
