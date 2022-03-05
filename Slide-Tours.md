@@ -1,4 +1,4 @@
-To enable, set the 'Enable Tours' option to true .
+To enable, set the `Enable Tours` option to true .
 Each image on the site will automatically have a slide in the tour. You can open the tour by clicking on the fullscreen icon when hovering over any image.
 MediaWiki allows adding some options to images, separated by the bar | character:
 WikiPublisher uses two options class and alt , you'll use them for an image like this:
