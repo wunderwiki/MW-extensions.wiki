@@ -1,10 +1,12 @@
 # Installation
 1. Unpack this extension into your Mediawiki site's Extensions directory. It is essential that the name of the directory remain WikiPublisher .
 2. Add the snippet below at the end of your localSettings.php file, located in your site's root. Replace the Site Address and Site Name values with your own.
-`$wgWikiPublisherConfig = [
-"Site Address" => "https://yoursiteaddress.com/",
-"Site Name" => "Your Site's Name",
-];`
+
+`$wgWikiPublisherConfig = [`
+`"Site Address" => "https://yoursiteaddress.com/",`
+`"Site Name" => "Your Site's Name",`
+`];`
+
 3. Add the line wfLoadExtension( 'WikiPublisher' ); after the above snippet.
 WikiPublisher is installed!
 # WikiPublisher settings
