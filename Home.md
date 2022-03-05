@@ -26,8 +26,8 @@ Content navigation:
 # HowTo
 The following features are currently available. Click on the links to get more details on how to use/configure them:
 * [Installation](Installation)
-* Slide Tours
-* Newsletter
-* LinkedIn Integration
-* Word export
-* Custom sidebar
+* [Slide Tours](Slide-Tours)
+* [Newsletter](Newsletter)
+* [LinkedIn Integration](LinkedIn-Integration)
+* [Word Export](Word-Export)
+* [Custom Sidebar](Custom Sidebar)
